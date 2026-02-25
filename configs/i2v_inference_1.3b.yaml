@@ -1,0 +1,32 @@
+# I2V Inference Configuration for 1.3B Model
+# Image + Text to Video (IT2V) inference config for Wan2.1-1.3B
+
+# Enable I2V mode
+i2v: true
+independent_first_frame: false
+
+# Wrapper Model Name (custom param to direct wrappers to the right folder)
+wrapper_model_name: Wan2.1-Fun-1.3B-InP
+
+# Model configuration
+generator_name: Wan2.1-T2V-1.3B
+generator_type: causal
+
+# Denoising steps
+denoising_step_list:
+- 1000
+- 750
+- 500
+- 250
+warp_denoising_step: true
+
+# Generation parameters
+num_frame_per_block: 3
+context_noise: 0
+mixed_precision: true
+
+# Model architecture kwargs
+model_kwargs:
+  timestep_shift: 5.0
+  local_attn_size: 15
+  sink_size: 1

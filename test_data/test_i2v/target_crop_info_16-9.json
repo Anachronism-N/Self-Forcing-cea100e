@@ -1,0 +1,10 @@
+[
+  {
+    "file_name": "test.png",
+    "caption": "A cinematic shot of a futuristic city with flying cars, high detailed, 8k",
+    "target_crop": {"target_bbox": [0,0,832,480], "target_ratio": "26:15"},
+    "type": "image",
+    "origin_width": 1024,
+    "origin_height": 1024
+  }
+]

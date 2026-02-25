@@ -1,0 +1,29 @@
+# I2V Inference Configuration for 14B Model
+# Image + Text to Video (IT2V) inference config
+
+# Enable I2V mode
+i2v: true
+independent_first_frame: true
+
+# Model configuration
+generator_name: Wan2.1-I2V-14B-480P
+generator_type: causal
+
+# Denoising steps (4-step distillation)
+denoising_step_list:
+- 1000
+- 750
+- 500
+- 250
+warp_denoising_step: true
+
+# Generation parameters
+num_frame_per_block: 4
+context_noise: 0
+mixed_precision: true
+
+# Model architecture kwargs
+model_kwargs:
+  timestep_shift: 5.0
+  local_attn_size: -1
+  sink_size: 0
